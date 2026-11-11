@@ -1,213 +1,100 @@
-# 🛍️ ShopFront – RSS Angular Sprint Project
+# 🛍️ ShopFront - Angular E-Commerce Application
 
-## Team Members
-
-- [eka8888](https://github.com/eka8888)
-- [zorro-amarillo](https://github.com/zorro-amarillo)
-- [S-Arashu](https://github.com/s-arashu)
-
----
-
-# Project Overview
+## Project Overview
 
 **ShopFront** is an e-commerce web application built with Angular as part of the RS School Angular course.
 
 The project demonstrates modern Angular development practices, including authentication, routing, reusable components, API integration, state management, and testing.
 
----
+📋 [Task requirements](https://github.com/rolling-scopes-school/tasks/tree/master/angular/tasks/angular-team-task)
 
-# Live Demo 🚀
+## 👥 Team
 
-👉 https://shopfront-angular.vercel.app
+- [Eka Kandelaki](https://github.com/eka8888)
+- [Yana Malakhova](https://github.com/zorro-amarillo)
+- [Anastasiya Yelfimova](https://github.com/s-arashu)
 
----
+## 🎯 My Contributions
 
-# Features
+- **Homepage & mock data:** Home page layout (Hero, Categories, Promo, New Arrivals), `CategoryService` and `ProductService` with signal-based state, dynamic slug/image generation
+- **Catalog & product details:** lazy-loaded Shop, Product Details, and Cart routes, route params, conditional cart button, reusable `QuantitySelector`
+- **Search & sorting:** `SearchService` as single source of truth, `queryParams` sync, custom pure `ProductsSortPipe`, `NothingFound` empty state
+- **Commercetools integration:** `HttpClient` services, fuzzy full-text search, pagination, category/price filtering, `adaptCtToProduct` adapter, 404 redirect, cart badge, `plurals` pipe
+- **Cart:** initial cart logic, quantity management, localStorage persistence via `effect()`
 
-## Authentication
+📝 My detailed sprint-by-sprint development notes: [`development-notes/zorro-amarillo/`](./development-notes/zorro-amarillo)
 
-- Customer Registration
-- Customer Login
-- Customer Logout
-- Protected Profile Page
-- Route Guards
-- Token Management
+## 🛠️ Technology Stack
 
-## Customer Profile
+| Category | Tools |
+|---|---|
+| Framework | Angular |
+| Language | TypeScript |
+| Styling | SCSS |
+| Forms | Angular Reactive Forms |
+| Reactive Programming | RxJS |
+| State Management | NgRx Signal Store |
+| API | Commercetools API |
+| Testing | Jest |
+| Linting | ESLint |
 
-- Update Personal Information
-- Manage Customer Addresses
-- Default Shipping Address
-- Default Billing Address
+## ✨ Features
 
-## Shopping
+### Authentication
 
-- Product Catalog
-- Product Details
-- Product Search
-- Shopping Cart
-
-## Angular Features
-
-- Standalone Components
-- Angular Routing
-- Lazy Loading
-- Reactive Forms
-- Angular Signals
-- RxJS
-- Dependency Injection
-- HttpClient
-- HTTP Interceptors
-- Unit Testing
-
----
-
-# Technologies
-
-- Angular
-- TypeScript
-- SCSS
-- Angular Router
-- Reactive Forms
-- Angular Signals
-- RxJS
-- HttpClient
-- NgRx Signal Store
-- Jest
-- ESLint
-- Commercetools API
-
----
-
-# Project Structure
-
-The project follows a feature-based architecture.
-
-```text
-src
-└── app
-    ├── core
-    │   ├── guards
-    │   ├── interceptors
-    │   ├── models
-    │   ├── services
-    │   └── stores
-    │
-    ├── features
-    │
-    ├── layout
-    │
-    └── shared
-        ├── adapters
-        ├── components
-        ├── constants
-        ├── data
-        ├── interfaces
-        ├── pipes
-        └── services
-```
-
----
-
-# Architecture
-
-### Core
-
-Contains application-wide functionality shared across the entire application.
-
-Includes:
-
-- Route Guards
-- HTTP Interceptors
-- Global Services
-- Models
-- State Stores
-
----
-
-### Features
-
-Contains business modules grouped by application functionality.
-
-Examples include:
-
-- Authentication
-- Shop
-- Cart
-- Home
-- Contact
-- About
-
----
-
-### Layout
-
-Contains the application's overall page layout and routing structure.
-
----
-
-### Shared
-
-Contains reusable functionality used throughout the application.
-
-Includes:
-
-- UI Components
-- Shared Services
-- Pipes
-- Interfaces
-- Constants
-- Adapters
-- Data
-- Utility classes
-
----
-
-# Developer Notes
-
-The application follows Angular best practices and is organized using a feature-based architecture.
-
-Main Angular concepts used throughout the project include:
-
-- Standalone Components
-- Reactive Forms
-- Angular Signals
-- RxJS
-- Dependency Injection
-- Lazy Loading
-- Route Guards
-- HTTP Interceptors
-- Reusable Shared Components
-- State Management
-
----
-
-# Sprint 4 Video Proof
-
-🎥 https://drive.google.com/file/d/1NekSxPp7suBNXMg5da-odcJoQubwk82_/view?usp=sharing
-
-The Sprint 4 demonstration includes:
-
-- Login Validation
-- Login API Error Handling
-- Network Error Handling
-- Successful Login
-- Profile Update
+- Customer registration and login
+- Routes protected with guards
+- Token management via HTTP interceptors
 - Logout
 
----
+### Customer Profile
 
-# Setup Instructions
+- Update personal information
+- Manage addresses (shipping & billing)
+- Set default addresses
 
-## Prerequisites
+### Shopping
 
-Before running the project, make sure you have installed:
+- Product catalog
+- Product details
+- Search
+- Shopping cart
+
+### Angular Practices
+
+- Standalone components
+- Lazy loading
+- Angular Router
+- Angular Signals
+- Reactive Forms
+- Dependency Injection
+- HttpClient & HTTP interceptors
+- Unit testing
+
+## 🚀 Deploy
+
+👉 [ShopFront Live Demo](https://shopfront-angular.vercel.app)
+
+## 📜 Available Scripts
+
+| Command | Action |
+|---|---|
+| `npm start` / `ng serve` | Starts local development server |
+| `npm run build` | Creates production-ready build |
+| `npm test` | Runs unit tests |
+| `npm run lint` | Checks code for style/quality issues |
+
+## 💻 Local Setup
+
+### Prerequisites
+
+Make sure you have installed:
 
 - Node.js
 - npm
 - Angular CLI
 
-Check your installed versions:
+Check versions:
 
 ```bash
 node -v
@@ -215,20 +102,22 @@ npm -v
 ng version
 ```
 
-## Clone the Repository
+### Installation
+
+1. Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd shopfront
+git clone https://github.com/Zorro-amarillo/shopfront-angular.git
+cd shopfront-angular
 ```
 
-## Install Dependencies
+2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-## Start the Development Server
+3. Start the development server
 
 ```bash
 npm start
@@ -240,32 +129,24 @@ or
 ng serve
 ```
 
-The application will be available at:
+4. Open your browser at:
 
 ```
 http://localhost:4200
 ```
+## 🏗️ Architecture
 
-## Build the Project
+The project follows a feature-based architecture:
 
-```bash
-npm run build
-```
+- `core/` - application-wide functionality: route guards, HTTP interceptors, global services, models, and state stores
+- `features/` - business modules grouped by functionality (auth, shop, cart, home, contact, about)
+- `layout/` - overall page layout and routing structure
+- `shared/` - reusable components, services, pipes, interfaces, constants, adapters, and utilities
 
-## Run Unit Tests
+Built with Angular best practices: standalone components, lazy loading, reactive forms, Angular Signals, RxJS, dependency injection, HTTP interceptors, and state management.
 
-```bash
-npm test
-```
+## 📌 Notes
 
-## Run ESLint
+This project is a fork of the original team project repository: [shopfront-angular](https://github.com/eka8888/shopfront-angular)
 
-```bash
-npm run lint
-```
-
----
-
-# Repository
-
-Developed as part of the **RS School Angular Course**.
+Developed as part of the [RS School Angular Course](https://rs.school/courses/angular).
