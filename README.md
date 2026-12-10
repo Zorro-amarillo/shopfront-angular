@@ -73,7 +73,7 @@ The project demonstrates modern Angular development practices, including authent
 
 ## 🚀 Deploy
 
-👉 [ShopFront Live Demo](https://shopfront-angular.vercel.app)
+👉 [ShopFront Live Demo](https://shopfront-ct.vercel.app/)
 
 ## 📜 Available Scripts
 
